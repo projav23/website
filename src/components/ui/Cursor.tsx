@@ -33,7 +33,18 @@ export function Cursor() {
   }, []);
 
   // Solo mostrar en dispositivos con mouse
-  if (typeof window !== 'undefined' && window.matchMedia('(hover: none)').matches) {
+  const [isDesktop, setIsDesktop] = useState(false);
+
+  useEffect(() => {
+    const checkDevice = () => {
+      setIsDesktop(window.matchMedia('(hover: hover) and (pointer: fine)').matches);
+    };
+    checkDevice();
+    window.addEventListener('resize', checkDevice);
+    return () => window.removeEventListener('resize', checkDevice);
+  }, []);
+
+  if (!isDesktop) {
     return null;
   }
 
