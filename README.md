@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Arquitectura y Renders - Portfolio Web
 
-## Getting Started
+Web profesional de arquitectura y renders creada con Next.js, TypeScript y Tailwind CSS.
 
-First, run the development server:
+## 🚀 Tecnologías
+
+- **Next.js 16** - Framework React
+- **TypeScript** - Tipado estático
+- **Tailwind CSS** - Estilos
+- **Framer Motion** - Animaciones
+- **GSAP** - Animaciones avanzadas
+- **Lenis** - Smooth scroll
+
+## 📦 Instalación
+
+```bash
+npm install
+```
+
+## 🛠️ Desarrollo
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🏗️ Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## 📁 Estructura
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/              # App Router de Next.js
+├── components/       # Componentes React
+│   ├── layout/      # Header, Footer
+│   ├── hero/        # Hero section
+│   ├── gallery/     # Galería de proyectos
+│   ├── animations/  # Componentes de animación
+│   └── ui/          # Componentes UI reutilizables
+├── hooks/           # Custom hooks
+└── utils/           # Utilidades
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎨 Características
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- ✅ Diseño moderno y profesional
+- ✅ Animaciones sutiles y fluidas
+- ✅ Responsive design
+- ✅ Smooth scroll
+- ✅ Custom cursor
+- ✅ Optimización de imágenes
+- ✅ SEO optimizado
 
-## Deploy on Vercel
+## 📝 Próximos pasos
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- [ ] Galería de proyectos con lightbox
+- [ ] Filtros por categoría
+- [ ] Formulario de contacto
+- [ ] Integración con CMS (opcional)
+- [ ] Blog/Insights section
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🚢 Deployment
+
+### Vercel (Recomendado)
+```bash
+npm install -g vercel
+vercel
+```
+
+### Netlify
+```bash
+npm install -g netlify-cli
+netlify deploy
+```
+
+## 📄 Licencia
+
+MIT
